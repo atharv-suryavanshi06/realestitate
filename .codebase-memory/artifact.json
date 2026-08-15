@@ -1,0 +1,11 @@
+{
+    "schema_version": 2,
+    "commit": "",
+    "indexed_at": "2026-08-15T07:48:21Z",
+    "project": "property",
+    "nodes": 559,
+    "edges": 1089,
+    "original_size": 1769472,
+    "compressed_size": 225527,
+    "compression_level": 9
+}
